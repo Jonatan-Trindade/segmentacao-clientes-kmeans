@@ -13,7 +13,7 @@ Identificar perfis de clientes para apoiar ações de marketing mais direcionada
 ## Dados
 
 - 500 clientes, com as variáveis `idade`, `renda_anual` e `pontuacao_gastos`.
-- Conjunto de dados fornecido no curso.
+- Conjunto de dados e materiais de apoio fornecidos no curso da Data Science Academy.
 
 ## Método
 
@@ -65,3 +65,7 @@ Python, Pandas, Scikit-learn, Seaborn, Matplotlib e Power BI.
 
 Jonatan Mateus dos Santos Trindade
 [LinkedIn](https://linkedin.com/in/jonatan-trindade) | [GitHub](https://github.com/Jonatan-Trindade)
+
+## Créditos
+
+Projeto desenvolvido como parte de um curso da Data Science Academy. O enunciado, o conjunto de dados e a imagem do laboratório vêm do curso. A análise dos perfis, os nomes dos segmentos, as visualizações e este README são de minha autoria.
