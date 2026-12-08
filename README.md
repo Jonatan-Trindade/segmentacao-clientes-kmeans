@@ -1,3 +1,5 @@
+![Segmentação de Clientes com K-Means](imagens/banner.jpeg)
+
 # Segmentação de Clientes com K-Means
 
 Projeto de curso (Data Science Academy) em que agrupei 500 clientes em 3 segmentos a partir de idade, renda anual e pontuação de gastos, usando K-Means em Python, com um relatório no Power BI.
